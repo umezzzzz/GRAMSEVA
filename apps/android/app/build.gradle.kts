@@ -16,8 +16,8 @@ android {
         versionCode = 1
         versionName = "1.0.0"
 
-        // Default to Android Emulator localhost; override via -PAPI_BASE_URL=... for staging/production
-        val apiBaseUrl = project.findProperty("API_BASE_URL")?.toString() ?: "http://10.0.2.2:5000/"
+        // Production Render API by default; override via -PAPI_BASE_URL=... for local emulator (e.g. http://10.0.2.2:5000/)
+        val apiBaseUrl = project.findProperty("API_BASE_URL")?.toString() ?: "https://gramseva-api-0pq0.onrender.com/"
         buildConfigField("String", "API_BASE_URL", "\"$apiBaseUrl\"")
     }
 
