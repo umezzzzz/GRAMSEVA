@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ಗ್ರಾಮಸೇವಾ</string>
+    <string name="tagline">ಗ್ರಾಮ ಪಂಚಾಯತ್ ಸ್ವಯಂಸೇವಕರಿಗಾಗಿ ಡಿಜಿಟಲ್ ದೂರು ಪೋರ್ಟಲ್</string>
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_track">ಟ್ರ್ಯಾಕ್</string>
+    <string name="nav_notifications">ಸೂಚನೆಗಳು</string>
+    <string name="nav_profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="register_complaint">ದೂರು ದಾಖಲಿಸಿ</string>
+    <string name="track_complaint">ದೂರು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ</string>
+</resources>

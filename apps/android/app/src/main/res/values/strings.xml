@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">GRAMSEVA</string>
+    <string name="tagline">Digital Complaint Portal for Gram Panchayat Volunteers</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_track">Track</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_profile">Profile</string>
+    <string name="register_complaint">Register Complaint</string>
+    <string name="track_complaint">Track Complaint</string>
+</resources>

@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: gramseva-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 2 run:app
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: FLASK_DEBUG
+        value: "false"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://gramseva.vercel.app
+      - key: DATABASE_URL
+        fromDatabase:
+          name: gramseva-db
+          property: connectionString
+
+databases:
+  - name: gramseva-db
+    plan: free
+    databaseName: gramseva
+    user: gramseva_user

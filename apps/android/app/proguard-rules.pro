@@ -1,0 +1,3 @@
+-keep class in.edu.kit.gramseva.data.remote.** { *; }
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**
